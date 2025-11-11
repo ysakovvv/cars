@@ -1,4 +1,3 @@
-# cars/views.py (альтернативный вариант)
 from rest_framework import viewsets
 from .models import Car
 from .serializers import CarSerializer
